@@ -1,5 +1,9 @@
 ## Hi there 👋
 
+:computer: **Ingeniero de Sistemas**
+
+### Contacto
+
 <!--
 **SocioExml/SocioExml** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
